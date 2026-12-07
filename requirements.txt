@@ -1,0 +1,5 @@
+pydantic
+joblib
+scikit-learn
+uvicorn
+fastapi
